@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Fran\\source\\repos\\solcuion 1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{0FB879B9-DC95-4F2C-B718-32F4604D30DF}|solcuion 1\\solcuion 1.pyproj|C:\\Users\\Fran\\source\\repos\\solcuion 1\\solcuion 1\\solcuion_1.py||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{0FB879B9-DC95-4F2C-B718-32F4604D30DF}|solcuion 1\\solcuion 1.pyproj|solutionrelative:solcuion 1\\solcuion_1.py||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0FB879B9-DC95-4F2C-B718-32F4604D30DF}|solcuion 1\\solcuion 1.pyproj|C:\\Users\\Fran\\source\\repos\\solcuion 1\\solcuion 1\\solucion02.py||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{0FB879B9-DC95-4F2C-B718-32F4604D30DF}|solcuion 1\\solcuion 1.pyproj|solutionrelative:solcuion 1\\solucion02.py||{8B382828-6202-11D1-8870-0000F87579D2}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 100,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "solucion02.py",
+              "DocumentMoniker": "C:\\Users\\Fran\\source\\repos\\solcuion 1\\solcuion 1\\solucion02.py",
+              "RelativeDocumentMoniker": "solcuion 1\\solucion02.py",
+              "ToolTip": "C:\\Users\\Fran\\source\\repos\\solcuion 1\\solcuion 1\\solucion02.py",
+              "RelativeToolTip": "solcuion 1\\solucion02.py",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002457|",
+              "WhenOpened": "2026-04-26T15:33:23.404Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "solcuion_1.py",
+              "DocumentMoniker": "C:\\Users\\Fran\\source\\repos\\solcuion 1\\solcuion 1\\solcuion_1.py",
+              "RelativeDocumentMoniker": "solcuion 1\\solcuion_1.py",
+              "ToolTip": "C:\\Users\\Fran\\source\\repos\\solcuion 1\\solcuion 1\\solcuion_1.py",
+              "RelativeToolTip": "solcuion 1\\solcuion_1.py",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002457|",
+              "WhenOpened": "2026-04-26T15:31:07.411Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
